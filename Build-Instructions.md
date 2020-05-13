@@ -1,0 +1,3 @@
+North Coast Modular Collective's OR Switch is a passive (requires no power) switch that changes between two banks of three combinations of trigger/gate signals. 
+
+Diodes on each of the inputs protect your gear from signal backflow in a way that mults don’t. Designed and perfected for blending and combining percussion patterns, this module allows for creative and performative expression of rhythmic sequences. This module is a collaboration between North Coast Modular Collective, AFRORACK, and Ali The Architect.
